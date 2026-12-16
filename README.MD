@@ -117,7 +117,7 @@ Repository layout covering the MCP server, markdown runbooks, automated tests, a
 + ├── runbooks.md                  # Structured markdown remediation guides for gateway timeouts, DB lock and 401 webhook errors
 + ├── test_triage.py               # Unit and integration test suite
 + ├── requirements.txt             # Python dependencies
-  ├── System Design                # System Design 
+  ├── docs/ #System Design diagram 
   └── README.md
 ```
 
