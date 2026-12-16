@@ -1,5 +1,7 @@
 # AI Incident Triage & MCP Runbook Agent
 
+[![incident_ci](https://github.com/rma10000/ai-incident-triage-mcp/actions/workflows/incident_ci.yml/badge.svg)](https://github.com/rma10000/ai-incident-triage-mcp/actions/workflows/incident_ci.yml)
+
 [![M8ven MCP](https://m8ven.ai/badge/mcp/rma10000-ai-incident-triage-mcp-1hv5cz?v=5ea385e79aee51338043debbde7fb81d)](https://m8ven.ai/mcp/rma10000-ai-incident-triage-mcp-1hv5cz?s=readme)
 
 A local Model Context Protocol (MCP) triage service that receives payment alert webhooks, queries SQLite error logs, pulls markdown runbooks, and writes instant incident summaries (£0 runtime cost)
