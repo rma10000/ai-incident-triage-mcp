@@ -1,6 +1,6 @@
 # AI Incident Triage & MCP Runbook Agent
 
-[https://m8ven.ai/badge/mcp/rma10000-ai-incident-triage-mcp-1hv5cz?v=5ea385e79aee51338043debbde7fb81d)](https://m8ven.ai/mcp/rma10000-ai-incident-triage-mcp-1hv5cz?s=readme
+[![M8ven MCP](https://m8ven.ai/badge/mcp/rma10000-ai-incident-triage-mcp-1hv5cz?v=5ea385e79aee51338043debbde7fb81d)](https://m8ven.ai/mcp/rma10000-ai-incident-triage-mcp-1hv5cz?s=readme
 
 When a P1 alert fires during peak payment traffic, the first 10 minutes are usually spent jumping between Datadog logs, SQL queries, and markdown runbooks just to figure out what broke.
 
