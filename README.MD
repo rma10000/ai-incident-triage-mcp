@@ -99,7 +99,9 @@ Correlated Log Events Found: 2
 Report saved to triage_report.txt
 Task complete. Press Ctrl+C to stop server
 ```
+
 ![Report Run](docs/triagereportrun.png)
+
 
 ## Engineering Trade Offs
 Key architectural choices made to prioritize speed, reliability, and zero external dependencies during live incidents
