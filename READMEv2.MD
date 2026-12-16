@@ -111,12 +111,13 @@ Repository layout covering the MCP server, markdown runbooks, automated tests, a
 ```diff
 @@  ai-incident-triage-mcp/ @@
 
-
+  
   ├── .github/workflows/           # Automated pytest CI pipeline
 + ├── triage_agent.py              # MCP Discovery endpoint, alert webhook and SQLite correlation logic
 + ├── runbooks.md                  # Structured markdown remediation guides for gateway timeouts, DB lock and 401 webhook errors
 + ├── test_triage.py               # Unit and integration test suite
 + ├── requirements.txt             # Python dependencies
+  ├── System Design                # System Design 
   └── README.md
 ```
 
