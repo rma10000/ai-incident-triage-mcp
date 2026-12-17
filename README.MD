@@ -122,7 +122,7 @@ Repository layout covering the MCP server, markdown runbooks, automated tests, a
 + ├── test_triage.py               # Unit and integration test suite
 + ├── requirements.txt             # Python dependencies
   ├── docs/ #System Design diagram 
-  └── README.md
+  └── README.MD
 ```
 
 
